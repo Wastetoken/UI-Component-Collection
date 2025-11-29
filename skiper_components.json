@@ -1,0 +1,519 @@
+{
+  "scraped_at": "2025-11-29T00:07:57.691474",
+  "total_components": 32,
+  "components": [
+    {
+      "title_id": "64",
+      "url": "https://skiper-ui.com/v1/skiper64",
+      "name": "Command Palette",
+      "description": "Use the famous Gooey effect on elements to make them feel like dripping liquid and apply it with just one line of code and no extra dependencies",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Try dragging the elements aroundWatch gooey effect when they intersect",
+      "cli_command": "npx shadcn add @skiper-ui/skiper64",
+      "usage_example": "// layout.tsx or component parent just need to use the div outside the elementimport{SkiperGooeyFilterProvider}from\"@/components/v1/skiper64\";constLayout=({children})=>{return(<div><SkiperGooeyFilterProvider/>{children}</div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.003999"
+    },
+    {
+      "title_id": "87",
+      "url": "https://skiper-ui.com/v1/skiper87",
+      "name": "Command Palette",
+      "description": "A top/bottom scrollable fade effect that creates smooth visual transitions at the top and bottom edges. And the best part is it doesn't use any JS or functions, just simple pure CSS animation.",
+      "dependencies": [
+        "react"
+      ],
+      "interaction_type": "Scroll to see the fade effectWatch the smooth fade transitionsLightweight css only animation",
+      "cli_command": "npx shadcn add @skiper-ui/skiper87",
+      "usage_example": "No code example found",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Built on top ofshadcn/ui ScrollAreacomponentOGjh3yy'spost on scroll masking.Recreated byGustav EkerotRecreated by meGur__vi",
+      "scraped_at": "2025-11-29T00:07:55.106832"
+    },
+    {
+      "title_id": "67",
+      "url": "https://skiper-ui.com/v1/skiper67",
+      "name": "Command Palette",
+      "description": "An interactive video player component with a hover effect and modal popup. Features a video thumbnail with a play button overlay that follows the cursor, and opens a full-screen video player modal with custom controls using media-chrome.",
+      "dependencies": [
+        "framer-motionmedia-chromelucide-react"
+      ],
+      "interaction_type": "Hover to see the play button follow your cursorClick to open the video player modalWatch video player with custom controls",
+      "cli_command": "npx shadcn add @skiper-ui/skiper67",
+      "usage_example": "import{VideoPlayer,VideoPlayerContent,VideoPlayerControlBar,VideoPlayerPlayButton,VideoPlayerTimeRange,VideoPlayerMuteButton,}from\"@/components/v1/skiper67\";constVideoPlayerExample=()=>{return(<VideoPlayerstyle={{width:\"100%\",height:\"100%\"}}><VideoPlayerContentsrc=\"/showreel/skiper-ui-showreel.mp4\"autoPlayslot=\"media\"className=\"w-full object-cover\"/><VideoPlayerControlBarclassName=\"absolute bottom-0 left-1/2 flex w-full max-w-7xl -translate-x-1/2 items-center justify-center px-5\"><VideoPlayerPlayButtonclassName=\"h-4 bg-transparent\"/><VideoPlayerTimeRangeclassName=\"bg-transparent\"/><VideoPlayerMuteButtonclassName=\"size-4 bg-transparent\"/></VideoPlayerControlBar></VideoPlayer>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.183132"
+    },
+    {
+      "title_id": "65",
+      "url": "https://skiper-ui.com/v1/skiper65",
+      "name": "Command Palette",
+      "description": "Development tool showing current Tailwind CSS breakpoint for responsive design. Features a visual indicator that displays the current breakpoint and helps with responsive development.",
+      "dependencies": [
+        "tailwindcss"
+      ],
+      "interaction_type": "try resizing the browserObserve breakpoint indicator",
+      "cli_command": "npx shadcn add @skiper-ui/skiper65",
+      "usage_example": "import{BreakpointIndicator}from\"@/components/v1/skiper65\";constLayout=({children})=>{return(<main><BreakpointIndicatorclassName=\"fixed bottom-0 left-0\"/>{children}</main>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.267678"
+    },
+    {
+      "title_id": "66",
+      "url": "https://skiper-ui.com/v1/skiper66",
+      "name": "Command Palette",
+      "description": "SVG clip path mask with custom geometric shapes for image masking. Features advanced SVG clip path techniques for creating unique image masks with clean geometric cuts.",
+      "dependencies": [
+        "tailwindcss"
+      ],
+      "interaction_type": "Watch the clip path masking effecttry resizing the browser",
+      "cli_command": "npx shadcn add @skiper-ui/skiper66",
+      "usage_example": "import{ClipDiv}from\"@/components/v1/skiper66\";constCustomMaskedContent=()=>{return(<divclassName=\"h-screen w-full\"><ClipDiv><h1className=\"text-4xl font-bold text-white\">Custom Content</h1></ClipDiv></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.340228"
+    },
+    {
+      "title_id": "63",
+      "url": "https://skiper-ui.com/v1/skiper63",
+      "name": "Command Palette",
+      "description": "use the famous apple squicircle effect on any element, make them feel more than just rounded corners with just one line of code and no extra dependencies",
+      "dependencies": [
+        "reactlucide-react"
+      ],
+      "interaction_type": "Try toggling filter on off in the optionsTry adjusting the values just littleObserve the main div with effect",
+      "cli_command": "npx shadcn add @skiper-ui/skiper63",
+      "usage_example": "No code example found",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.425726"
+    },
+    {
+      "title_id": "61",
+      "url": "https://skiper-ui.com/v1/skiper61",
+      "name": "Command Palette",
+      "description": "Interactive mouse follow animations with simple and spring-based tracking effects. Features multiple cursor followers with different animation styles and spring physics.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Try moving the mouse in containerWatch spring-based trackingScroll to see different examples",
+      "cli_command": "npx shadcn add @skiper-ui/skiper61",
+      "usage_example": "import{SimpleMouseFollow,SpringMouseFollow}from\"@/components/v1/skiper61\";constDemoSkiper61=()=>{return(<main><SimpleMouseFollow/><SpringMouseFollow/></main>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.501149"
+    },
+    {
+      "title_id": "58",
+      "url": "https://skiper-ui.com/v1/skiper58",
+      "name": "Command Palette",
+      "description": "Text roll hover effects and staggered character animations. Features smooth text transitions where characters roll and animate individually on hover.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Try hovering over the textWatch the text roll",
+      "cli_command": "npx shadcn add @skiper-ui/skiper58",
+      "usage_example": "import{Skiper58,TextRoll}from\"@/components/v1/skiper58\";constCustomTextRoll=()=>{return(<div><TextRollclassName=\"text-2xl font-bold\">Hover me</TextRoll><TextRollclassName=\"text-4xl font-extrabold\"center>Centered Animation</TextRoll></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.571148"
+    },
+    {
+      "title_id": "62",
+      "url": "https://skiper-ui.com/v1/skiper62",
+      "name": "Command Palette",
+      "description": "Custom hook for creating looping animations with configurable timing and transitions. Features a reusable hook that handles animation loops with customizable duration and easing.",
+      "dependencies": [
+        "framer-motionreact"
+      ],
+      "interaction_type": "Watch looping animationsObserve timing configurations",
+      "cli_command": "npx shadcn add @skiper-ui/skiper62",
+      "usage_example": "import{useLoop}from\"@/components/v1/skiper62\";constCustomLoopExample=()=>{const{key}=useLoop(2000);// 2 second delayconstitems=[\"Item 1\",\"Item 2\",\"Item 3\"];constcurrentItem=items[key%items.length];return(<divclassName=\"flex h-screen items-center justify-center\"><motion.divkey={key}initial={{opacity:0,scale:0.8}}animate={{opacity:1,scale:1}}exit={{opacity:0,scale:1.2}}transition={{duration:0.5}}>{currentItem}</motion.div></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:55.652255"
+    },
+    {
+      "title_id": "54",
+      "url": "https://skiper-ui.com/v1/skiper54",
+      "name": "Command Palette",
+      "description": "A beautiful carousel with clip-path animations and smooth transitions. Features a stunning clip-path effect that creates depth and visual interest with centered slides and customizable options.",
+      "dependencies": [
+        "embla-carousel-autoplayframer-motionlucide-react"
+      ],
+      "interaction_type": "Try swiping or dragging imagesTry clicking on the navigation buttonsObserve clip-path animation with smooth transitionsOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper54",
+      "usage_example": "No code example found",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Illustrations byAarzooAly- Used with permission for demonstration purposes.",
+      "scraped_at": "2025-11-29T00:07:55.737078"
+    },
+    {
+      "title_id": "53",
+      "url": "https://skiper-ui.com/v1/skiper53",
+      "name": "Command Palette",
+      "description": "A beautiful vertical hover expand gallery with smooth animations and interactive effects. Features a stunning vertical expand effect that creates depth and visual interest with hover interactions and customizable options.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Try hovering over the imagesObserve vertical expand effect",
+      "cli_command": "npx shadcn add @skiper-ui/skiper53",
+      "usage_example": "import{HoverExpand_002}from\"@/components/v1/skiper53\";// Using the hover expand component with custom imagesconstCustomHoverExpand=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",code:\"# 01\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",code:\"# 02\",},// ... more images];return<HoverExpand_002images={images}className=\"\"/>;};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Illustrations byAarzooAly",
+      "scraped_at": "2025-11-29T00:07:55.813274"
+    },
+    {
+      "title_id": "52",
+      "url": "https://skiper-ui.com/v1/skiper52",
+      "name": "Command Palette",
+      "description": "A beautiful hover expand gallery with smooth animations and interactive effects. Features a stunning horizontal expand effect that creates depth and visual interest with hover interactions and customizable options.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Try hovering over the imagesObserve vertical expand effect",
+      "cli_command": "npx shadcn add @skiper-ui/skiper52",
+      "usage_example": "import{HoverExpand_001}from\"@/components/v1/skiper52\";// Using the hover expand component with custom imagesconstCustomHoverExpand=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",code:\"# 01\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",code:\"# 02\",},// ... more images];return<HoverExpand_001images={images}className=\"\"/>;};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Illustrations byAarzooAly",
+      "scraped_at": "2025-11-29T00:07:55.885062"
+    },
+    {
+      "title_id": "51",
+      "url": "https://skiper-ui.com/v1/skiper51",
+      "name": "Command Palette",
+      "description": "A beautiful creative effect carousel with smooth animations and customizable navigation. Features a stunning creative effect that creates depth and visual interest with centered slides and customizable options.",
+      "dependencies": [
+        "swiperframer-motion"
+      ],
+      "interaction_type": "Try swiping cards left or rightTry grab a card and go all the way to endOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper51",
+      "usage_example": "import{Carousel_005}from\"@/components/v1/skiper51\";// Using the carousel component with custom imagesconstCustomCarousel=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",},// ... more images];return(<Carousel_005images={images}showPagination={true}showNavigation={true}loop={true}autoplay={true}spaceBetween={0}/>);};",
+      "props": null,
+      "customization": "{{prev:{shadow:true,translate:[0,0,-400],},next:{translate:[\"100%\",0,0],},}}",
+      "attribution": "Illustrations byAarzooAlyCarousel bySwiper.js",
+      "scraped_at": "2025-11-29T00:07:56.059719"
+    },
+    {
+      "title_id": "50",
+      "url": "https://skiper-ui.com/v1/skiper50",
+      "name": "Command Palette",
+      "description": "A beautiful creative effect carousel with smooth animations and customizable navigation. Features a stunning creative effect that creates depth and visual interest with centered slides and customizable options.",
+      "dependencies": [
+        "swiperframer-motion"
+      ],
+      "interaction_type": "Try swiping cards left or rightTry grab a card and go all the way to endOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper50",
+      "usage_example": "import{Carousel_004}from\"@/components/v1/skiper50\";// Using the carousel component with custom imagesconstCustomCarousel=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",},// ... more images];return(<Carousel_004images={images}showPagination={true}showNavigation={true}loop={true}autoplay={true}spaceBetween={0}/>);};",
+      "props": null,
+      "customization": "{{prev:{shadow:true,origin:\"left center\",translate:[\"-5%\",0,-200],rotate:[0,100,0],},next:{origin:\"right center\",translate:[\"5%\",0,-200],rotate:[0,-100,0],},}}",
+      "attribution": "Illustrations byAarzooAlyCarousel bySwiper.js",
+      "scraped_at": "2025-11-29T00:07:56.143120"
+    },
+    {
+      "title_id": "48",
+      "url": "https://skiper-ui.com/v1/skiper48",
+      "name": "Command Palette",
+      "description": "A swipeable card stack component with smooth animations and touch gestures. Features a modern card-stacking effect where users can swipe through cards with natural physics-based animations.",
+      "dependencies": [
+        "swiperframer-motion"
+      ],
+      "interaction_type": "Try swiping cards left or rightTry grab a card and go all the way to endOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper48",
+      "usage_example": "import{Carousel_002}from\"@/components/v1/skiper48\";// Using the carousel component with custom imagesconstCustomCarousel=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",},// ... more images];return(<Carousel_002images={images}showPagination={true}showNavigation={true}loop={true}autoplay={true}spaceBetween={40}/>);};",
+      "props": null,
+      "customization": "<SwiperclassName=\"Carousal_001\"/>",
+      "attribution": "Illustrations byAarzooAlyCarousel bySwiper.js",
+      "scraped_at": "2025-11-29T00:07:56.237937"
+    },
+    {
+      "title_id": "47",
+      "url": "https://skiper-ui.com/v1/skiper47",
+      "name": "Command Palette",
+      "description": "A beautiful 3D coverflow carousel with smooth animations and customizable navigation. Features a stunning 3D effect that creates depth and visual interest with centered slides and customizable options.",
+      "dependencies": [
+        "swiperframer-motion"
+      ],
+      "interaction_type": "Try swiping or dragging imagesTry clicking on the pagination dotsObserve 3D coverflow effect with depth and rotationOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper47",
+      "usage_example": "import{Carousel_001}from\"@/components/v1/skiper47\";// Using the carousel component with custom imagesconstCustomCarousel=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",},// ... more images];return(<Carousel_001images={images}showPagination={true}showNavigation={true}loop={true}autoplay={true}spaceBetween={40}/>);};",
+      "props": null,
+      "customization": "{{rotate:0,// Rotation angleslideShadows:false,// Enable/disable slide shadowsstretch:0,// Stretch effectdepth:100,// Depth of the 3D effectmodifier:2.5,// Effect modifier}}",
+      "attribution": "Illustrations byAarzooAlyCarousel bySwiper.js",
+      "scraped_at": "2025-11-29T00:07:56.325432"
+    },
+    {
+      "title_id": "49",
+      "url": "https://skiper-ui.com/v1/skiper49",
+      "name": "Command Palette",
+      "description": "A beautiful 3D coverflow carousel with smooth animations and customizable navigation. Features a stunning 3D effect that creates depth and visual interest with centered slides and customizable options.",
+      "dependencies": [
+        "swiperframer-motion"
+      ],
+      "interaction_type": "Try swiping cards left or rightTry grab a card and go all the way to endOptional autoplay with customizable timing",
+      "cli_command": "npx shadcn add @skiper-ui/skiper49",
+      "usage_example": "import{Carousel_003}from\"@/components/v1/skiper49\";// Using the carousel component with custom imagesconstCustomCarousel=()=>{constimages=[{src:\"/path/to/image1.jpg\",alt:\"Description 1\",},{src:\"/path/to/image2.jpg\",alt:\"Description 2\",},// ... more images];return(<Carousel_003images={images}showPagination={true}showNavigation={true}loop={true}autoplay={true}spaceBetween={0}/>);};",
+      "props": null,
+      "customization": "{{rotate:40,// Rotation angleslideShadows:true,// Enable/disable slide shadowsstretch:0,// Stretch effectdepth:100,// Depth of the 3D effectmodifier:1,// Effect modifier}}",
+      "attribution": "Illustrations byAarzooAlyCarousel bySwiper.js",
+      "scraped_at": "2025-11-29T00:07:56.408013"
+    },
+    {
+      "title_id": "40",
+      "url": "https://skiper-ui.com/v1/skiper40",
+      "name": "Command Palette",
+      "description": "A collection of beautifully animated link components with lightweight CSS-only hover effects. Features five unique link animations including underline reveals, icon transitions, and blend mode effects. Perfect for creating engaging navigation and call-to-action elements.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "interaction_type": "Try hover over links to see animationsLightweight css only animation",
+      "cli_command": "npx shadcn add @skiper-ui/skiper40",
+      "usage_example": "import{Link000,Link001,Link002,Link003,Link004,Link005,}from\"@/components/v1/skiper40\";constSkiper40Demo=()=>{return(<divclassName=\"flex flex-col gap-4\">{/* no animation */}<Link000href=\"#\">Contact Us</Link000>{/* underline left to right */}<Link001href=\"mailto:contact@example.com\">Contact Us</Link001>{/* underline right to left */}<Link002href=\"https://example.com\">Visit Website</Link002>{/* underline center */}<Link003href=\"/about\">About Page</Link003>{/* height 0 - full */}<Link004href=\"/services\">Our Services</Link004>{/* width 0 - full width*/}<Link005href=\"/contact\">Get in Touch</Link005></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Inspired by and adapted fromcursor.com",
+      "scraped_at": "2025-11-29T00:07:56.524705"
+    },
+    {
+      "title_id": "41",
+      "url": "https://skiper-ui.com/v1/skiper41",
+      "name": "Command Palette",
+      "description": "A lightweight CSS-only utility that applies progressive blur effects on top of text content. Creates elegant visual depth with customizable gradient overlays and backdrop filters for enhanced readability and visual appeal.",
+      "dependencies": [
+        "react"
+      ],
+      "interaction_type": "Scroll to see the text reveal effectLightweight css only",
+      "cli_command": "npx shadcn add @skiper-ui/skiper41",
+      "usage_example": "import{ProgressiveBlur}from\"@/components/v1/skiper41\";constDemoSkiper41=()=>{return(<mainclassName=\"relative h-full w-full bg-[#f5f4f3]\"><ProgressiveBlurposition=\"top\"backgroundColor=\"#f5f4f3\"/><ProgressiveBlurposition=\"bottom\"backgroundColor=\"#f5f4f3\"/>{/* content */}</main>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Inspired by and adapted fromdevouringdetails.com",
+      "scraped_at": "2025-11-29T00:07:56.602353"
+    },
+    {
+      "title_id": "39",
+      "url": "https://skiper-ui.com/v1/skiper39",
+      "name": "Command Palette",
+      "description": "An animated crowd canvas that creates a lively scene of walking people using HTML5 Canvas and GSAP animations. Features sprite-based character animations with realistic walking movements and crowd management.",
+      "dependencies": [
+        "gsapreact"
+      ],
+      "interaction_type": "Automatically adjusts to screen sizeAnimated crowd of walking people",
+      "cli_command": "npx shadcn add @skiper-ui/skiper39",
+      "usage_example": "import{CrowdCanvas,Skiper39}from\"@/components/v1/skiper39\";// Using the complete componentconstDemoSkiper39=()=>{return<Skiper39/>;};// Using just the crowd canvasconstCustomCrowd=()=>{return(<divclassName=\"relative h-screen w-full\"><CrowdCanvassrc=\"/images/peeps/all-peeps.png\"rows={15}cols={7}/></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Inspired by and adapted fromcodepen.io/zadvorskyIllustration byopenpeeps.com",
+      "scraped_at": "2025-11-29T00:07:56.681341"
+    },
+    {
+      "title_id": "31",
+      "url": "https://skiper-ui.com/v1/skiper31",
+      "name": "Command Palette",
+      "description": "A dynamic scroll-based text and icon animation component featuring three different animation variants. Creates stunning parallax effects with characters and icons that move, rotate, and scale based on scroll position.",
+      "dependencies": [
+        "framer-motionlenis"
+      ],
+      "interaction_type": "Scroll to trigger character animationsCharacters move and transform based on scroll3D perspective transformations",
+      "cli_command": "npx shadcn add @skiper-ui/skiper31",
+      "usage_example": "constSkiper31Demo=()=>{consttargetRef=useRef<HTMLDivElement|null>(null);const{scrollYProgress}=useScroll({target:targetRef,});return(<divref={targetRef}className=\"relative box-border flex h-[210vh] items-center justify-center gap-[2vw] overflow-hidden bg-[#f5f4f3] p-[2vw]\"><divclassName=\"font-geist w-full max-w-4xl text-center text-6xl font-bold uppercase tracking-tighter text-black\"style={{perspective:\"500px\",}}>{[\"S\",\"k\",\"I\",\"P\",\"E\",\"R\",\"U\",\"I\"].map((char,index)=>(<CharacterV1key={index}char={char}index={index}centerIndex={centerIndex}scrollYProgress={scrollYProgress}/>))}</div></div>);",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:56.796146"
+    },
+    {
+      "title_id": "37",
+      "url": "https://skiper-ui.com/v1/skiper37",
+      "name": "Command Palette",
+      "description": "A collection of animated number components featuring countdown timers, random number generators, and smooth value transitions. Built with Number Flow and Framer Motion for engaging user experiences.",
+      "dependencies": [
+        "framer-motion@number-flow/reactreact-intersection-observer"
+      ],
+      "interaction_type": "Different text animationsScroll down to see other animationsTrigger animations when in view",
+      "cli_command": "npx shadcn add @skiper-ui/skiper37",
+      "usage_example": "import{AnimatedNumber_001,AnimatedNumber_002,AnimatedNumber_003,AnimatedNumber_004,}from\"@/components/v1/skiper37\";// Countdown timer with pause/reset controlsconstCountdownDemo=()=>{return<AnimatedNumber_001/>;};// Spring-based number animationconstSpringDemo=()=>{return<AnimatedNumber_002/>;};// Random number generatorconstRandomDemo=()=>{return<AnimatedNumber_003/>;};// while in view + Number FlowconstNumberFlowDemo=()=>{return<AnimatedNumber_004/>;};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Learn more aboutNumber Flowlibrary for smooth number transitionsAnimation techniques learned fromAnimations.devby Emil Kowalski",
+      "scraped_at": "2025-11-29T00:07:56.875698"
+    },
+    {
+      "title_id": "28",
+      "url": "https://skiper-ui.com/v1/skiper28",
+      "name": "Command Palette",
+      "description": "A 3D perspective text scroll effect that creates depth and visual interest as users scroll. The text rotates and translates in 3D space, creating an immersive scrolling experience with smooth animations powered by Framer Motion and Lenis.",
+      "dependencies": [
+        "framer-motionlenis"
+      ],
+      "interaction_type": "3d Text AnimationScroll to see 3D perspective text animationText rotates and translates in 3D space",
+      "cli_command": "npx shadcn add @skiper-ui/skiper28",
+      "usage_example": "import{Skiper28}from\"@/components/v1/skiper28\";// Using the 3D perspective text scroll componentconstDemoSkiper28=()=>{return(<main><Skiper28/></main>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:56.933624"
+    },
+    {
+      "title_id": "26",
+      "url": "https://skiper-ui.com/v1/skiper26",
+      "name": "Command Palette",
+      "description": "Advanced theme toggle component with View Transition API animations. Features multiple animation variants including circle, circle-blur, bottom-up, and GIF-based transitions.",
+      "dependencies": [
+        "framer-motionnext-themeslucide-react"
+      ],
+      "interaction_type": "Toggle theme with animated transitionsDrag options panel to repositionChange animation variants and GIFs",
+      "cli_command": "npx shadcn add @skiper-ui/skiper26",
+      "usage_example": "No code example found",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "UtilizingView Transition APIInspired by and adapted fromrudrodip/theme-toggle-effect.Referskiper4for more button variants.Legacy versionlegacy.skiper-ui",
+      "scraped_at": "2025-11-29T00:07:57.028198"
+    },
+    {
+      "title_id": "30",
+      "url": "https://skiper-ui.com/v1/skiper30",
+      "name": "Command Palette",
+      "description": "A stunning parallax image gallery with smooth scrolling animations. Features multiple columns of images that move at different speeds creating a dynamic depth effect. Perfect for showcasing portfolios or image collections with engaging scroll interactions.",
+      "dependencies": [
+        "framer-motionlenis"
+      ],
+      "interaction_type": "Scroll to see parallax effectSmooth image column animations",
+      "cli_command": "npx shadcn add @skiper-ui/skiper30",
+      "usage_example": "import{Skiper30}from\"@/components/v1/skiper30\";// Using the parallax image galleryconstDemoSkiper30=()=>{return(<main><Skiper30/></main>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Inspired by and adapted fromolivierlaroseandmill3.studio",
+      "scraped_at": "2025-11-29T00:07:57.114523"
+    },
+    {
+      "title_id": "34",
+      "url": "https://skiper-ui.com/v1/skiper34",
+      "name": "Command Palette",
+      "description": "Interactive sticky card stack with smooth scroll-based scaling animations. Features a collection of project cards that scale and transform as users scroll, creating an engaging parallax effect with framer-motion animations and Lenis smooth scrolling.",
+      "dependencies": [
+        "framer-motionlenis"
+      ],
+      "interaction_type": "Scroll to see card sticky animationsObserve cards transform and rotateFeel the smooth scrolling",
+      "cli_command": "npx shadcn add @skiper-ui/skiper34",
+      "usage_example": "import{StickyCard_003}from\"@/components/v1/skiper34\";constimages=[\"/images/lummi/img14.png\",\"/images/lummi/img30.png\",\"/images/lummi/img19.png\",\"/images/lummi/img21.png\",\"/images/lummi/img23.png\",\"/images/lummi/imgp2.png\",\"/images/lummi/img27.png\",];constSkiper34=()=>{return(<sectionclassName=\"relative flex w-screen flex-col items-center gap-[10vh] py-[10vh]\">{images.map((img,idx)=>(<StickyCard_003key={idx}imgUrl={img}/>))}</section>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "illustrations are fromlummi.ai",
+      "scraped_at": "2025-11-29T00:07:57.187178"
+    },
+    {
+      "title_id": "19",
+      "url": "https://skiper-ui.com/v1/skiper19",
+      "name": "Command Palette",
+      "description": "A scroll-driven stroke animation that follows scroll progress with a beautiful curved path. Features a dynamic SVG path that fills based on scroll position, creating an engaging visual effect that responds to user scrolling.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Scroll to see the stroke animation progressWatch the Line path grow as you scroll",
+      "cli_command": "npx shadcn add @skiper-ui/skiper19",
+      "usage_example": "import{motion,useTransform}from\"framer-motion\";constDemoSkiper19=()=>{const{scrollYProgress}=useScroll();return(<divclassName=\"h-[350vh] w-full bg-white\"><LinePathclassName=\"absolute inset-0\"scrollYProgress={scrollYProgress}/></div>);};constLinePath=({className,scrollYProgress,}:{className:string;scrollYProgress:any;})=>{constpathLength=useTransform(scrollYProgress,[0,1],[0.5,1]);return(<svgwidth=\"1278\"height=\"2319\"viewBox=\"0 0 1278 2319\"fill=\"none\"overflow=\"visible\"xmlns=\"http://www.w3.org/2000/svg\"className={className}><motion.pathd=\"M876.605 394.131C788.982 335.917 696.198 358.139 691.836 416.303C685.453 501.424 853.722 498.43 941.95 409.714C1016.1 335.156 1008.64 186.907 906.167 142.846C807.014 100.212 712.699 198.494 789.049 245.127C889.053 306.207 986.062 116.979 840.548 43.3233C743.932 -5.58141 678.027 57.1682 672.279 112.188C666.53 167.208 712.538 172.943 736.353 163.088C760.167 153.234 764.14 120.924 746.651 93.3868C717.461 47.4252 638.894 77.8642 601.018 116.979C568.164 150.908 557 201.079 576.467 246.924C593.342 286.664 630.24 310.55 671.68 302.614C756.114 286.446 729.747 206.546 681.86 186.442C630.54 164.898 492 209.318 495.026 287.644C496.837 334.494 518.402 366.466 582.455 367.287C680.013 368.538 771.538 299.456 898.634 292.434C1007.02 286.446 1192.67 309.384 1242.36 382.258C1266.99 418.39 1273.65 443.108 1247.75 474.477C1217.32 511.33 1149.4 511.259 1096.84 466.093C1044.29 420.928 1029.14 380.576 1033.97 324.172C1038.31 273.428 1069.55 228.986 1117.2 216.384C1152.2 207.128 1188.29 213.629 1194.45 245.127C1201.49 281.062 1132.22 280.104 1100.44 272.673C1065.32 264.464 1044.22 234.837 1032.77 201.413C1019.29 162.061 1029.71 131.126 1056.44 100.965C1086.19 67.4032 1143.96 54.5526 1175.78 86.1513C1207.02 117.17 1186.81 143.379 1156.22 166.691C1112.57 199.959 1052.57 186.238 999.784 155.164C957.312 130.164 899.171 63.7054 931.284 26.3214C952.068 2.12513 996.288 3.87363 1007.22 43.58C1018.15 83.2749 1003.56 122.644 975.969 163.376C948.377 204.107 907.272 255.122 913.558 321.045C919.727 385.734 990.968 497.068 1063.84 503.35C1111.46 507.456 1166.79 511.984 1175.68 464.527C1191.52 379.956 1101.26 334.985 1030.29 377.017C971.109 412.064 956.297 483.647 953.797 561.655C947.587 755.413 1197.56 941.828 936.039 1140.66C745.771 1285.32 321.926 950.737 134.536 1202.19C-6.68295 1391.68 -53.4837 1655.38 131.935 1760.5C478.381 1956.91 1124.19 1515 1201.28 1997.83C1273.66 2451.23 100.805 1864.7 303.794 2668.89\"stroke=\"#C2F84F\"strokeWidth=\"20\"style={{pathLength,strokeDashoffset:useTransform(pathLength,(value)=>1-value),}}/></svg>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Inspired by and adapted fromcomgio.ai",
+      "scraped_at": "2025-11-29T00:07:57.263161"
+    },
+    {
+      "title_id": "17",
+      "url": "https://skiper-ui.com/v1/skiper17",
+      "name": "Command Palette",
+      "description": "Interactive sticky card stack with GSAP-powered scroll animations. Features a collection of cards that scale, rotate, and transform as users scroll, creating an engaging parallax effect with smooth GSAP animations and Lenis smooth scrolling.",
+      "dependencies": [
+        "gsaplenis@gsap/react"
+      ],
+      "interaction_type": "Scroll to see card scaling and rotation animationsSticky cardsSmooth scrolling with Lenis",
+      "cli_command": "npx shadcn add @skiper-ui/skiper17",
+      "usage_example": "import{StickyCard002}from\"@/components/v1/skiper17\";constcards=[{id:1,image:\"/path/to/your/image1.jpg\",alt:\"Description 1\",},{id:2,image:\"/path/to/your/image2.jpg\",alt:\"Description 2\",},// Add more cards as needed];constBasicDemo=()=>{return(<divclassName=\"h-screen w-full\"><StickyCard002cards={cards}/></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "illustrations are fromlummi.ai",
+      "scraped_at": "2025-11-29T00:07:57.332375"
+    },
+    {
+      "title_id": "25",
+      "url": "https://skiper-ui.com/v1/skiper25",
+      "name": "Command Palette",
+      "description": "Interactive music player with animated waveform visualization. Features a clickable button that plays/pauses audio with real-time animated bars that respond to the music state. Perfect for creating engaging audio controls with smooth spring animations.",
+      "dependencies": [
+        "framer-motionuse-sound"
+      ],
+      "interaction_type": "Click to play/pause musicWatch the animated waveform bars",
+      "cli_command": "npx shadcn add @skiper-ui/skiper25",
+      "usage_example": "import{MusicToggleButton}from\"@/components/v1/skiper25\";// Using just the music toggle buttonconstDemoSkiper25Button=()=>{return(<mainclassName=\"flex h-screen w-full items-center justify-center\"><MusicToggleButton/></main>);};",
+      "props": null,
+      "customization": "const[play,{pause,sound}]=useSound(\"/audio/your-custom-audio.mp3\",{loop:true,onplay:()=>setIsPlaying(true),onend:()=>setIsPlaying(false),onpause:()=>setIsPlaying(false),onstop:()=>setIsPlaying(false),soundEnabled:true,});",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:57.396382"
+    },
+    {
+      "title_id": "16",
+      "url": "https://skiper-ui.com/v1/skiper16",
+      "name": "Command Palette",
+      "description": "Interactive sticky card stack with smooth scroll-based scaling animations. Features a collection of project cards that scale and transform as users scroll, creating an engaging parallax effect with framer-motion animations and Lenis smooth scrolling.",
+      "dependencies": [
+        "framer-motionlenis"
+      ],
+      "interaction_type": "Scroll to see card scaling animationsWatch cards transform and scaleSmooth scrolling",
+      "cli_command": "npx shadcn add @skiper-ui/skiper16",
+      "usage_example": "import{StickyCard_001}from\"@/components/v1/skiper16\";constprojects=[{title:\"Your Project 1\",src:\"/path/to/your/image1.png\",},{title:\"Your Project 2\",src:\"/path/to/your/image2.png\",},// Add more projects as needed];constDemoSkiper16=()=>{constcontainer=useRef<HTMLDivElement>(null);const{scrollYProgress}=useScroll({target:container,offset:[\"start start\",\"end end\"],});return(<mainref={container}className=\"relative flex w-full flex-col items-center justify-center  py-[50vh]\">{projects.map((project,i)=>{consttargetScale=Math.max(0.5,1-(projects.length-i-1)*0.1,);return(<StickyCard_001key={`p_${i}`}i={i}{...project}progress={scrollYProgress}range={[i*0.25,1]}targetScale={targetScale}/>);})}</main>);};<PropsTableprops={[{name:\"i\",description:\"Index of the card in the stack\",default:\"0\",},{name:\"title\",description:\"Title of the project\",default:\"Project\",},{name:\"src\",description:\"Image source path for the project card\",default:\"/images/lummi/img8.png\",},{name:\"progress\",description:\"Scroll progress value from framer-motion useScroll hook\",default:\"MotionValue\",},{name:\"range\",description:\"Scroll range for animation [start, end]\",default:\"[0, 1]\",},{name:\"targetScale\",description:\"Target scale value for the card transformation\",default:\"0.5\",},]}/>### Attribution\n\nillustrations are from[lummi.ai](https://www.lummi.ai/)",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": null,
+      "scraped_at": "2025-11-29T00:07:57.472423"
+    },
+    {
+      "title_id": "4",
+      "url": "https://skiper-ui.com/v1/skiper4",
+      "name": "Command Palette",
+      "description": "Inspired by and adapted from toggles.dev. This implementation is rebuilt in React and Framer Motion, avoiding external toggle packages for seamless theme integration. Use them for implementing dark/light mode switching in your applications with full control over animations and theme state management.",
+      "dependencies": [
+        "framer-motionclsx"
+      ],
+      "interaction_type": "Animated svg on toogleTheme does't change on toogle",
+      "cli_command": "npx shadcn add @skiper-ui/skiper4",
+      "usage_example": "import{ThemeToggleButton1,ThemeToggleButton2,ThemeToggleButton3,ThemeToggleButton4,ThemeToggleButton5,}from\"@/components/v1/skiper4\";constDemoSkiper4=()=>{return(<divclassName=\"flex items-center justify-center gap-4 p-8\"><ThemeToggleButton1className=\"h-12 w-12\"/><ThemeToggleButton2className=\"h-12 w-12\"/><ThemeToggleButton3className=\"h-12 w-12\"/><ThemeToggleButton4className=\"h-12 w-12\"/><ThemeToggleButton5className=\"h-12 w-12\"/></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "Learn more about useThemeToggle hook fromskiper26Inspired by and adapted fromtoggles.dev(Open Source CSS Theme Toggles by Alfie Jones)",
+      "scraped_at": "2025-11-29T00:07:57.586856"
+    },
+    {
+      "title_id": "3",
+      "url": "https://skiper-ui.com/v1/skiper3",
+      "name": "Command Palette",
+      "description": "Elegant play button with Apple-inspired design and smooth hover animations. Features a dynamic toggle that expands from a circular button to a full-width player interface with smooth spring animations and glassmorphism effects.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "interaction_type": "Click the toggle button to expand/collapse",
+      "cli_command": "npx shadcn add @skiper-ui/skiper3",
+      "usage_example": "constDemoSkiper3=()=>{const[toggle,setToggle]=useState(false);return(<divclassName=\"flex h-full w-full items-center justify-center bg-[#121212]\"><motion.divlayout><motion.divclassName=\"relative flex items-center justify-between overflow-hidden\"style={{borderRadius:9999,width:60}}initial={{scale:0,y:\"100%\"}}animate={{scale:1,y:0,width:!toggle?60:330}}transition={{type:\"spring\",bounce:0.16}}>{/* Your play button content */}</motion.div></motion.div><buttononClick={()=>setToggle((x)=>!x)}>Toggle</button></div>);};",
+      "props": null,
+      "customization": "No code example found",
+      "attribution": "No attribution required with Skiper UI Pro.",
+      "scraped_at": "2025-11-29T00:07:57.689503"
+    }
+  ],
+  "errors": {}
+}
